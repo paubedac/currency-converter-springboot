@@ -106,8 +106,8 @@ All tables use an unique alphanumeric primary key (`code` of type `VARCHAR`):
 erDiagram
 
     CURRENCIES {
-        string code PK "Currency Code (ex: CLP)",
-        string name "Currency Name (ex: Chilean Peso)",
+        string code PK "Currency Code (ex: CLP)"
+        string name "Currency Name (ex: Chilean Peso)"
         string symbol "Currency Symbol (ex: $)"
     }
 
