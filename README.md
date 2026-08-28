@@ -47,7 +47,7 @@ neonpulse_api/
     │   │       │   ├── RateEntity.java               # JPA Entity for rates (unique code)
     │   │       │   └── repository/
     │   │       │       ├── CurrencyJpaRepository.java# Spring Data JPA Repository for currencies (String PK)
-    │   │       │       └── rAteJpaRepository.java    # Spring Data JPA Repository for rates (String PK)
+    │   │       │       └── RateJpaRepository.java    # Spring Data JPA Repository for rates (String PK)
     │   │       │
     │   │       └── web/                              # Web Adapter (REST Controllers & DTOs)
     │   │           ├── config/
@@ -106,7 +106,7 @@ All tables use an unique alphanumeric primary key (`code` of type `VARCHAR`):
 erDiagram
 
     CURRENCIES {
-        string code PK "Currency Code (ex: CLP)"
+        string code PK "Currency Code (ex: CLP)",
         string name "Currency Name (ex: Chilean Peso)",
         string symbol "Currency Symbol (ex: $)"
     }
